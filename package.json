@@ -1,0 +1,74 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "author": {
+    "name": "Enablero",
+    "email": "hello@enablero.com",
+    "url": "https://enablero.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "automotive manufacturing",
+    "car parts production",
+    "vehicle components",
+    "automobile bumpers",
+    "car seat manufacturing",
+    "manufacturing dashboard",
+    "industrial components"
+  ],
+  "contributors": [
+    {
+      "name": "Enablero",
+      "email": "hello@enablero.com",
+      "url": "https://enablero.com"
+    }
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prepare": "husky",
+    "postbuild": "next-sitemap --config next-sitemap.config.mjs"
+  },
+  "dependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.0",
+    "@hookform/resolvers": "5.0.1",
+    "@mui/icons-material": "7.1.0",
+    "@mui/material": "7.1.0",
+    "@next/third-parties": "^15.5.2",
+    "eslint-config-prettier": "10.1.5",
+    "eslint-plugin-prettier": "5.5.1",
+    "framer-motion": "12.23.3",
+    "mui-tel-input": "9.0.1",
+    "next": "15.1.8",
+    "next-intl": "4.1.0",
+    "next-sitemap": "4.2.3",
+    "picomatch": "4.0.2",
+    "react": "19.0.0",
+    "react-countup": "6.5.3",
+    "react-dom": "19.0.0",
+    "react-hook-form": "7.56.4",
+    "react-multi-carousel": "2.8.6",
+    "react-pdf": "10.0.1",
+    "react-svg-worldmap": "2.0.0-alpha.16",
+    "rtl-detect": "1.1.2",
+    "yup": "1.6.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3",
+    "@types/node": "20",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "@types/rtl-detect": "1.0.3",
+    "eslint": "9",
+    "eslint-config-next": "15.1.8",
+    "husky": "9.1.7",
+    "lint-staged": "16.0.0",
+    "prettier": "3.5.3",
+    "typescript": "5"
+  }
+}

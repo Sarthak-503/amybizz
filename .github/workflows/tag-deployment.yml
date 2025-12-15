@@ -1,0 +1,80 @@
+name: Deploy to Amazon ECS
+
+on:
+  push:
+    tags:
+      - '**' # Trigger on pushes to the main branch
+
+jobs:
+  ci-deploy-env:
+    runs-on: ubuntu-latest # You need Ubuntu to run Docker
+
+    steps:
+      # Step 1: Checkout the repository
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: Get Image tag
+        run: echo "IMAGE_TAG=$(echo ${{ github.ref_name }} | awk -F'-' '{print $2}')" >> $GITHUB_ENV
+      - run: echo ${{env.IMAGE_TAG}}
+      - name: Get Env
+        run: echo "TAG_ENV=$(echo ${{ github.ref_name }} | awk -F'-' '{print $1}')" >> $GITHUB_ENV
+      - run: echo ${{env.TAG_ENV}}
+      - name: get-name
+        run: |
+          echo "REPO_NAME=$(basename ${{ github.repository }})" >> $GITHUB_ENV
+      - name: print-name
+        run: |
+          echo "${{ env.REPO_NAME }}"
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ap-south-1
+      - name: Set Repo Uri
+        id: repoUri
+        run: echo "REPO_URI=${{vars.DOCKER_REPO_URI}}/${{ env.REPO_NAME }}" >> $GITHUB_ENV
+
+      - name: Render ECS Task Definition
+        uses: aws-actions/amazon-ecs-render-task-definition@v1
+        with:
+          task-definition: devops/ecs-task-def-${{env.TAG_ENV}}.json
+          container-name: ${{ env.REPO_NAME }}
+          image: ${{env.REPO_URI}}:${{env.IMAGE_TAG}}
+        id: rendered-task-def
+
+      - name: Register Task Definition
+        run: |
+          # Remove tags field from task definition if it exists
+          TASK_DEF=$(cat ${{ steps.rendered-task-def.outputs.task-definition }} | jq 'del(.tags)')
+          echo "$TASK_DEF" > task-def-no-tags.json
+
+          if ! aws ecs register-task-definition \
+            --cli-input-json file://task-def-no-tags.json; then
+            echo "Failed to register task definition"
+            exit 1
+          fi
+
+      - name: Run ECS Task
+        run: |
+          # Get first subnet from the default VPC
+          SUBNET_ID=$(aws ec2 describe-subnets --filters "Name=default-for-az,Values=true" --query 'Subnets[0].SubnetId' --output text)
+
+          # Get security group from the default VPC
+          SECURITY_GROUP_ID=$(aws ec2 describe-security-groups --filters "Name=group-name,Values=default" --query 'SecurityGroups[0].GroupId' --output text)
+
+          # Get the latest task definition ARN
+          TASK_FAMILY="${{ env.REPO_NAME }}"
+          TASK_DEF_ARN=$(aws ecs describe-task-definition \
+            --task-definition $TASK_FAMILY \
+            --query 'taskDefinition.taskDefinitionArn' \
+            --output text)
+
+          echo "Using Subnet: $SUBNET_ID"
+          echo "Using Security Group: $SECURITY_GROUP_ID"
+          echo "Using Task Definition: $TASK_DEF_ARN"
+
+          aws ecs run-task \
+            --cluster enablero-cluster \
+            --task-definition $TASK_DEF_ARN \
+            --launch-type EC2

@@ -1,0 +1,766 @@
+{
+  "enablero": {
+    "sitemap": "Sitemap",
+    "poweredby": "Powered By",
+    "enablero": "Enablero",
+    "privatelTd": "Private Ltd"
+  },
+  "aboutUs": {
+    "heading1": "Your Finance Partner in Growth",
+    "subHeading1": "At Amybizz, we take care of everything from bookkeeping to audit, giving you more time to focus on growing your business.",
+    "heading2": "Scalable Accounting for Ambitious Teams",
+    "subHeading2": "Whether you're a startup or scaling fast, our flexible solutions grow with your business — from core bookkeeping to advanced financial planning.",
+    "heading3": "Real People. Real Expertise",
+    "subHeading3": "Our team of experienced finance professionals brings human insight, not just automation — offering hands-on support when it matters most.",
+    "aboutUsImageTitle": "Finance Partner Image",
+    "description": "At Amybizz, we deliver reliable accounting and bookkeeping solutions tailored to your business needs — so you can focus on what matters most.",
+    "button": "Read More"
+  },
+  "foundersDetails": {
+    "heading": "About the founder - Manisha Dhiman",
+    "subHeading": "Helping businesses stay financially organized and compliant with decades of proven expertise.",
+    "aboutUsImageTitle": "Finance Partner Image",
+    "firstDescription": "Manisha Dhiman, the founder of AMY Bizz FZE, is a seasoned finance professional with extensive expertise in accounting, tax advisory, and financial compliance. With over a decade of experience in managing finances across various sectors, she established AMY Bizz with a vision to provide dependable, efficient, and personalized financial solutions to businesses in the UAE.",
+    "secondDescription": "Driven by a passion for accuracy and integrity, Manisha leads a team of professionally qualified accountants, tax consultants, auditors, and financial advisors who bring deep domain knowledge and practical insight to every client engagement. Together, the team is dedicated to helping startups, SMEs, and growing enterprises achieve compliance, optimize their processes, and make informed financial decisions.",
+    "thirdDescription": "Her leadership is rooted in transparency, excellence, and client-first service — values that define the culture at AMY Bizz and ensure lasting relationships with clients across the Emirates.",
+    "button": "Read More"
+  },
+  "businessHighlights": {
+    "businessPlanning": "Business planning strategy & Execution",
+    "financialProjections": "Financial projections and analysis",
+    "internationalBusiness": "International business opportunity"
+  },
+  "focusSection": {
+    "whyUs":"Why Us",
+    "heading1": "Focus on What Matters Most",
+    "subheading1": "We take care of your Accounting, Bookkeeping, Taxation, Financial and Payroll services, so you can fully concentrate on growing and managing your business.",
+    "heading2": "Our Vision for a Smarter Financial Future",
+    "subheading2": "To be the most trusted and innovative financial partner for businesses across the UAE and beyond.",
+    "haveQuestions": "Have Questions"
+  },
+  "aboutFocusSection": {
+    "heading1": "Ready to Streamline Your Finances?",
+    "subheading1": "Take the first step toward financial clarity and success with AMY Bizz. Whether you need expert VAT compliance, precise bookkeeping, or strategic financial advice, we’re here to help.",
+    "heading2": "Tailored Solutions to Elevate Your Business",
+    "subheading2": "Contact us today to discover how our tailored solutions can elevate your business. Let’s build a stronger financial foundation together!",
+    "haveQuestions": "Have Questions"
+  },
+
+  "whyChooseUs": {
+    "whyChooseUsTitle": "Why Choose Us",
+    "whyChooseUsHeading": "Customizing Solutions with Our Full Range of Expertise",
+    "point1": "A dedicated team with expertise across industries.",
+    "point2": "Customized solutions for startups, SMEs, and multinational firms.",
+    "point3": "Transparent pricing with flexible packages.",
+    "point4": "Ongoing support through your dedicated account manager.",
+    "point5": "Secure handling of your financial data."
+  },
+  "whoWeAre": {
+    "whoWeAreHeading": " Who We Are",
+    "subHeadingOne": "About Our Company",
+    "subHeadingTwo": "Your vision, our expert financial solutions!",
+    "descriptionOne": "At AmyBizz, we know that businesses need reliable financial support without overspending. That’s why we provide professional Accounting, Bookkeeping, VAT & Corporate Tax Filing, and Financial Reporting services—ensuring your finances are managed by specialists you can count on.",
+    "sectionHeading": "Reliable & Trustworthy",
+    "descriptionTwo": "With solid expertise and a growing network of satisfied clients, we are dedicated to delivering practical, results-driven solutions tailored for startups, SMEs, and growing businesses in today’s competitive market."
+  },
+  "vissionMissionWhyChooseUsSection": {
+    "visionTitle": "Vision",
+    "visionDescription": "To be the most trusted and innovative financial partner for businesses across the UAE and beyond.",
+    "missionTitle": "Mission",
+    "missionDescription": "To empower businesses with accurate, ethical, and reliable financial solutions that drive growth and compliance.",
+    "whyChooseTitle": "Why Choose AMY Bizz FZE?",
+    "point1": "A dedicated team with expertise across industries.",
+    "point2": "Customized solutions for startups, SMEs, and multinational firms.",
+    "point3": "Transparent pricing with flexible packages.",
+    "point4": "Ongoing support through your dedicated account manager.",
+    "point5": "Secure handling of your financial data."
+  },
+  "companyOverview": {
+    "welcomeTitle": "Welcome to Amybizz!",
+    "paragraph1": "AMY Bizz FZE is a trusted team of qualified accountants, tax consultants, auditors, and financial advisors headquartered in Dubai, UAE. With a deep understanding of local regulations and global best practices, we specialize in providing end-to-end financial solutions tailored to startups, SMEs, and growing enterprises.",
+    "paragraph2": "Established with a vision to simplify accounting and compliance, AMY Bizz has become a reliable name for businesses seeking expert guidance in UAE VAT, corporate tax, bookkeeping, internal audits, and outsourced accounting functions. We pride ourselves on delivering transparent, timely, and tech-enabled financial services that empower our clients to focus on what matters most — growing their business.",
+    "paragraph3": "Whether you are launching a new venture, expanding operations, or aiming for financial clarity, AMY Bizz FZE is your strategic partner in navigating the complexities of finance in the UAE.",
+    "paragraph4": "AMY Bizz FZE is a team of experienced and qualified accountants, auditors, and tax advisors based in Dubai, UAE. We specialize in delivering a wide range of financial services, including VAT compliance, corporate tax planning, bookkeeping, payroll, and outsourced accounting across the Emirates.",
+    "paragraph5": "At AMY Bizz, we are committed to helping businesses navigate the UAE's evolving regulatory landscape with clarity, accuracy, and confidence. Whether you're a startup, SME, or established enterprise, we provide customized financial solutions that ensure compliance, optimize performance, and support long-term growth.",
+    "paragraph6": "At AMY Bizz FZE, we provide end-to-end accounting, tax, and financial compliance services designed to support businesses in the UAE's dynamic regulatory environment. Our team stays up to date with the latest changes in UAE tax laws and corporate regulations, ensuring your business remains compliant and financially prepared. We offer tailored solutions in VAT registration and filing, corporate tax advisory, bookkeeping, payroll processing, internal audits, and MIS reporting. Our experts assess your current financial position, streamline your accounting systems, and help you implement proactive strategies to reduce risks and improve financial clarity. Whether you're just starting or scaling up, AMY Bizz ensures your financial foundation is strong, accurate, and aligned with your business goals.",
+    "whoWeAreTitle": "Who We Are",
+    "whatWeDoTitle": "What We Do"
+  },
+  "whatWeDo": {
+    "whatWeDoTitle": "What We Do",
+    "whatWeDoHeading": "Complete Financial Solutions",
+    "whatWeDoSubHeading": "Supporting businesses with compliance, clarity, and growth.",
+    "whatWeDoDescription": "At AMY Bizz FZE, we provide end-to-end accounting, tax, and financial compliance services tailored to the UAE’s dynamic regulatory environment. Our experts stay updated with the latest UAE tax laws and corporate regulations to ensure your business always meets compliance requirements.",
+    "whatWeDoSectionHeading": "Comprehensive Services",
+    "whatWeDoSectionDescription": "We handle VAT registration & filing, corporate tax advisory, bookkeeping, payroll processing, internal audits, and MIS reporting—delivering complete financial solutions under one roof."
+  },
+  "coreValue": {
+    "coreValueTitle": "Our Approach",
+    "empathyTitle": "Empathy",
+    "empathyDescription": "Understanding your business needs first and providing solutions that truly fit your goals.",
+
+    "innovationTitle": "Innovation",
+    "innovationDescription": "Providing tailored solutions for accounting, tax, and compliance challenges.",
+
+    "technologyTitle": "Technology",
+    "technologyDescription": "Leveraging cloud-based tools for efficiency, automation, and real-time insights.",
+
+    "complianceTitle": "Compliance",
+    "complianceDescription": "Ensuring strict compliance with UAE Corporate Tax and VAT regulations.",
+
+    "partnershipTitle": "Partnership",
+    "partnershipDescription": "Building strong, long-term client partnerships based on trust and collaboration.",
+
+    "professionalServiceTitle": "Professional Service",
+    "professionalServiceDescription": "Delivering professional, accurate, and timely financial services every time.",
+
+    "securityTitle": "Security",
+    "securityDescription": "Guaranteeing 100% confidentiality and robust data protection.",
+
+    "clientCentricityTitle": "Client-Centricity",
+    "clientCentricityDescription": "Providing personalized support tailored to each client’s unique requirements.",
+
+    "valueTitle": "Value",
+    "valueDescription": "Helping you save time, reduce costs, and stay fully compliant."
+  },
+  "homeCoreValue": {
+    "coreValueTitle": "Core Values",
+    "trustTitle": "Trust",
+    "trustDescription": "At Amybizz, we build long-term relationships through honest, transparent, and dependable financial services you can count on.",
+
+    "integrityTitle": "Integrity",
+    "integrityDescription": "We uphold the highest ethical standards in every transaction, ensuring honest reporting and full regulatory compliance.",
+
+    "securityTitle": "Security",
+    "securityDescription": "Your financial data is protected with advanced encryption, secure systems, and strict confidentiality protocols — we prioritize your peace of mind.",
+
+    "commitmentTitle": "Commitment",
+    "commitmentDescription": "We’re dedicated to your business growth by providing timely, accurate, and customized accounting solutions tailored to your goals.",
+
+    "excellenceTitle": "Excellence",
+    "excellenceDescription": "We continuously strive for quality in everything we do — from service delivery to client communication — ensuring you receive the best.",
+
+    "clientCentricityTitle": "Client-Centricity",
+    "clientCentricityDescription": "Your business needs are at the heart of our service. We listen, understand, and deliver solutions that align with your objectives.",
+
+    "innovationTitle": "Innovation",
+    "innovationDescription": "We embrace modern tools and automation to deliver smarter, faster, and more efficient financial management.",
+
+    "responsivenessTitle": "Responsiveness",
+    "responsivenessDescription": "We believe in prompt support, clear communication, and being accessible whenever you need us — because time matters.",
+
+    "professionalismTitle": "Professionalism",
+    "professionalismDescription": "Our qualified team brings industry expertise and a results-driven mindset to every client interaction, ensuring reliable performance."
+  },
+
+  "keyProperties": {
+    "capabilityAndStrength": "Capability And Strengths"
+  },
+  "header": {
+    "contactUs": "Contact Us"
+  },
+  "hero": {
+    "heading": "Welcome to AMYBizz",
+    "subHeading1": "Balancing Your Books, Securing your future",
+    "subHeading2": "Amybizz delivers precise bookkeeping, Finance Management and Auditing Services helping businesses stay compliant, confident, and ahead.",
+    "button": "Company Profile"
+  },
+  "heading": "Vision",
+  "customers": {
+    "customer": "Our Valuable Customer's",
+    "endUser": "End Users"
+  },
+  "banner": {
+    "heading": "Looking for a reliable accounting partner",
+    "subHeading": "Let’s talk about how we can simplify your finances with a customized plan!",
+    "button": "Lets Connect"
+  },
+  "footer": {
+    "aboutIcmcTitle": "At AMYBizz, we are dedicated to delivering accurate and dependable financial solutions tailored to the unique needs of businesses and individuals across the UAE. With a client-focused approach and a team of qualified professionals, we simplify financial management so you can focus on growing your business with confidence.",
+    "ourCapability": "Our Capability",
+    "product": "Products",
+    "resources": "Resources",
+    "homeLink": "Home",
+    "aboutUsLink": "About Us",
+    "features": "Features",
+    "servicesLink": "Services",
+    "contactUsLink": "Contact Us",
+    "carrers": "Carrers",
+    "supportTitle": "Support",
+    "helpCenter": "Help Center",
+    "faq": "FAQ",
+    "accountingAndBookKeepingHeading": "Accounting & Bookkeeping",
+    "auditAndAssuranceHeading": "Audit & Assurance",
+    "vatRegistrationHeading": "VAT Registration",
+    "vatReportingHeading": "VAT Reporting",
+    "corporateTaxRegistrationHeading": "Corporate Tax Registration",
+    "corporateTaxFilingHeading": "Corporate Tax Filing",
+    "payrollServicesHeading": "Payroll Services",
+    "misReportingAndComplianceReviewHeading": "MIS Reporting and Compliance Review",
+    "followUsTitle": "Follow Us",
+    "subscribeText": "Subscribe to our newsletter",
+    "copyrightText": "Gymmanagement. All rights reserved.",
+    "termsAndConditions": "Terms And Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms Of Use",
+    "isoCertificate": "ISO Certificate",
+    "vision": "Vision",
+    "services": "Services",
+    "ourExpertise": "Our Expertise",
+    "customer": "Customer",
+    "company": "Company"
+  },
+  "contactUs": {
+    "heading": "Let’s Build Your Financial Future Together",
+    "subHeading": "Contact Amybizz for personalized bookkeeping, tax, and accounting services tailored to your business goals."
+  },
+  "product": {
+    "productHeading": "Our Services",
+    "description": "We bring deep industry expertise to every project, ensuring excellence in manufacturing, infrastructure.",
+    "button": "View More"
+  },
+  "statsBanner": {
+    "statsBannerAlt": "Stats Background"
+  },
+  "productCategory": {
+    "product": "Product"
+  },
+  "policyAndObjective": {
+    "title": "Quality Policy And Quality Objectives",
+    "subtitle": "ISO CERTIFICATE"
+  },
+  "contactUsInfo": {
+    "contactPersonTitle": "CONTACT PERSON",
+    "contactUsTitle": "Get In Touch"
+  },
+  "clientSatisfaction": {
+    "title": "Client Satisfaction",
+    "description": "Our clients trust us for precision-engineered Foam Insulation Components, Foam Parts, and reliable Foam Sealing Solutions. With a focus on quality, durability, and customization, we ensure seamless manufacturing solutions across automotive, aerospace, and industrial sectors. Their satisfaction stems from our consistent performance, timely delivery, and commitment to excellence—making us a preferred partner in the industry.",
+    "factorsTitle": "Some of the factors that have made us highly successful in the industry are as follows: ",
+    "latestInfrastructure": "Latest infrastructure",
+    "qualityControl": "Strict quality control measures",
+    "expertWorkforce": "Expert workforce",
+    "customProducts": "Custom designed products",
+    "industryExperience": "Enriched industry experience"
+  },
+  "trustedPartners": {
+    "title": "Trusted by Leading OEMs and Industry Innovators",
+    "description": "Over the past three decades, Industrial Components Mfg. Co. has proudly built long-term partnerships with Tier-1 OEMs and major manufacturers across automotive, telecom, electronics, and white goods sectors. Our ability to deliver high-quality components with precision, reliability, and cost-efficiency has earned the trust of renowned brands."
+  },
+  "worldwideMap": {
+    "title": "Trusted Worldwide",
+    "description": "From India to the world — our solutions serve clients across continents with precision, performance, and reliability."
+  },
+  "qualityControl": {
+    "heading": "Quality Control & Testing",
+    "subHeading": "We maintain ISO-certified inspection at every stage using specialized tools and trained experts.",
+    "facilitiesTitle": "Facilities Include: ",
+    "bulletPoint1": "Profile Projector, Shore Hardness Tester, Moisture Analyzer",
+    "bulletPoint2": "DVC, DMM, Lux Meter, Crimp Load Tester",
+    "bulletPoint3": "In-Process & Final Quality Checks (PDI)"
+  },
+
+  "contactUsForm": {
+    "name": "Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Message",
+    "submit": "Submit"
+  },
+
+  "contactUsFormValidations": {
+    "nameRequired": "Name is required",
+    "nameInvalid": "Name must contain only letters, spaces, and dots",
+    "nameMin": "Name must be at least 2 characters",
+    "nameMax": "Name cannot exceed 50 characters",
+
+    "phoneNumberRequired": "Phone Number is required",
+    "phoneNumberInvalid": "Invalid Phone Number",
+
+    "emailIdRequired": "Email is required",
+    "emailIdInvalid": "Email must be a valid email address",
+    "emailIdMax": "Email cannot exceed 255 characters",
+    "messageRequired": "Message is required"
+  },
+  "productsOverview": {
+    "heading": "Products Overview",
+    "description": "At ICMC, we specialize in delivering high-performance plastic and foam-based solutions tailored for automotive, white goods, and industrial applications. Our comprehensive product range includes polyurethane (PU) foam, expanded polyethylene (EPE) foam, cross-linked polyethylene (XLPE/IXPE) foam, nitrile foam, melamine foam, EVA foam, EPDM components, neoprene foam, extruded polystyrene (XPS) foam, PVC components, non-woven felt, and EPT sealer components. Engineered to meet the highest standards of precision, durability, and sustainability, our solutions help manufacturers improve efficiency, safety, and design integration across diverse industries."
+  },
+  "HOME_PAGE": {
+    "META_DATA": {
+      "URL": "https://amybizz.com/",
+      "TITLE": "Amybizz Services",
+      "DESCRIPTION": "Explore ICMC’s expertise in manufacturing and infrastructure, delivering high-quality, technology-driven solutions since 1993. From automation to digital transformation, we empower industries for the future.",
+      "KEY_WORDS": "Manufacturing solutions, Infrastructure technology, Industrial automation, Digital transformation, Quality-driven engineering, Smart manufacturing."
+    }
+  },
+  "formSubmission": {
+    "submissionTitle": "Thanks for Reaching Out!",
+    "submissionDescription": "We’ve received your message and will get back to you shortly.",
+    "backButton": "Back"
+  },
+  "customerImage": {
+    "customerLogoImage": "Customer Logo Image"
+  },
+  "servicesHeader": {
+    "servicesHeading1": "Stress-Free Compliance. Every Time.",
+    "servicesSubHeading1": "We stay on top of tax rules, filing deadlines, and financial regulations — so you don’t have to.",
+    "servicesHeading2": "Insightful Reporting That Drives Results",
+    "servicesSubHeading2": "Amybizz turns raw financial data into actionable insights to support smarter business strategies and stronger profitability.",
+    "servicesHeading3": "One Dashboard. Total Financial Control",
+    "servicesSubHeading3": "Gain visibility into your business finances with centralized, cloud-based tools — from tracking expenses to generating real-time reports.",
+    "servicesHeading4": "Accounting by the book. Perform with trust",
+    "servicesSubHeading4": "Gain visibility into your business finances with centralized, cloud-based tools — from tracking expenses to generating real-time reports."
+  },
+  "serviceFocusSection": {
+    "heading1": "Ready to streamline your finances?",
+    "subheading1": "Take the first step toward financial clarity and growth with us. Whether you need expert VAT & Corporate Tax compliance, accurate bookkeeping, or insightful financial reporting, we’re here to support you. Contact us today to explore how our tailored solutions can simplify your finances and empower your business. Let’s build a stronger financial future together!",
+    "contactUsButton": "CONTACT US TODAY"
+  },
+  "services": {
+    "accountingAndBookKeepingHeading": "Accounting & Bookkeeping",
+    "accountingAndBookKeepingHeadingSubheading": "AMY Bizz FZE offers expert accounting and bookkeeping services in Dubai, providing accurate financial records and comprehensive reporting for businesses across the UAE. We ensure your financial data is organized, compliant, and ready for strategic decision-making.",
+    "auditAndAssuranceHeading": "Audit & Assurance",
+    "auditAndAssuranceHeadingSubheading": "Our audit and assurance services provide independent verification of your financial statements, ensuring transparency, compliance with regulations, and enhanced credibility with stakeholders. We help identify areas for improvement in your financial processes.",
+
+    "vatRegistrationHeading": "VAT Registration",
+    "vatRegistrationHeadingSubheading": "We streamline the VAT registration process for businesses in the UAE, ensuring timely and accurate submission of all required documentation. Our experts guide you through the complexities of VAT registration with the Federal Tax Authority.",
+
+    "vatReportingHeading": "VAT Reporting",
+    "vatReportingHeadingSubheading": "AMY Bizz FZE provides comprehensive VAT reporting services, including preparation and filing of VAT returns. We ensure accurate calculations, timely submissions, and compliance with all UAE VAT regulations to avoid penalties.",
+
+    "corporateTaxRegistrationHeading": "Corporate Tax Registration",
+    "corporateTaxRegistrationHeadingSubheading": "Our corporate tax registration service ensures your business is properly registered with the relevant authorities in compliance with UAE corporate tax laws. We handle all documentation and procedures for a seamless registration process.",
+
+    "corporateTaxFilingHeading": "Corporate Tax Filing",
+    "corporateTaxFilingHeadingSubheading": "We offer end-to-end corporate tax filing services, including tax calculation, return preparation, and submission. Our experts minimize your tax liability while ensuring full compliance with UAE corporate tax regulations.",
+
+    "payrollServicesHeading": "Payroll Services",
+    "payrollServicesHeadingSubheading": "Our comprehensive payroll services ensure accurate and timely payment processing for your employees while maintaining compliance with UAE labor laws. We handle calculations, deductions, reporting, and all payroll-related compliance requirements.",
+
+    "misReportingAndComplianceReviewHeading": "MIS Reporting and Compliance Review",
+    "misReportingAndComplianceReviewHeadingSubheading": "We provide detailed Management Information System (MIS) reporting and compliance review services to help you make informed business decisions. Our reports offer valuable insights into your financial performance while ensuring regulatory compliance."
+  },
+  "accountingAndBookkeeping": {
+    "accountingHeading1": "Streamline Your Finances with AMY Bizz FZE's Outsourced Accounting Services in Dubai",
+    "accountingSubHeading1": "In today's fast-paced and competitive UAE market, efficient financial management is more than just a necessity—it's a strategic advantage. As businesses scale, handling accounting and compliance in-house can become time-consuming and costly. That's where AMY Bizz FZE comes in. We offer smart, reliable outsourced accounting services in Dubai that help businesses reduce overheads, ensure regulatory compliance, and gain clear financial visibility.",
+    "accountingSubHeading2": "Our services are designed to support startups, SMEs, and growing enterprises by managing day-to-day accounting operations, maintaining accurate records, and offering insights that lead to better decision-making. Whether you need support with bookkeeping, VAT compliance, payroll processing, or financial reporting, our expert team ensures everything is handled professionally—so you can focus on what matters most: your business growth.",
+    "accountingHeading2": "At AMY Bizz FZE, we go beyond basic accounting. Our tailored solutions include:",
+    "accountingPoint1": "Bookkeeping & Ledger Management",
+    "accountingDesc1": "Daily transaction recording, reconciliations, and journal entries.",
+    "accountingPoint2": "Financial Reporting & Analysis",
+    "accountingDesc2": "Preparation of profit & loss statements, balance sheets, and cash flow reports for better business planning.",
+    "accountingPoint3": "VAT & Tax Services",
+    "accountingDesc3": "From registration to return filing and audit support, we ensure complete compliance with UAE tax regulations.",
+    "accountingPoint4": "Payroll Services",
+    "accountingDesc4": "Salary processing, WPS compliance, employee benefits calculations, and documentation.",
+    "accountingPoint5": "Audit Assistance & Internal Reviews",
+    "accountingDesc5": "Support in preparing for audits and enhancing internal financial controls.",
+    "accountingPoint6": "Custom MIS & Forecasting",
+    "accountingDesc6": "Regular financial summaries and reports to help management make timely, informed decisions.",
+    "note1": "Our services are ideal for entrepreneurs, freelancers, startups, and established firms looking for a cost-effective, scalable, and professional solution to their accounting needs. With AMY Bizz FZE as your financial partner, you benefit from a dedicated team, real-time support, and confidentiality you can count on."
+  },
+  "auditAndAssurance": {
+    "auditHeading1": "Enhance Business Efficiency with Internal Audit Services by AMY Bizz FZE in UAE",
+    "auditSubHeading1": "In UAE rapidly evolving and highly regulated business landscape, companies must proactively monitor their financial and operational systems to remain competitive and compliant. At AMY Bizz FZE, we offer professional Internal Audit Services in Dubai designed to help organizations assess internal controls, reduce risks, and improve overall performance.",
+    "auditSubHeading2": "Whether you're a startup, SME, or large enterprise, our internal audit solutions help ensure that your operations align with your strategic objectives and UAE regulatory requirements. With our experience in handling businesses across various industries, we deliver clear insights and actionable recommendations to strengthen your internal frameworks.",
+    "auditHeading2": "What is an Internal Audit?",
+    "auditSubHeading3": "An internal audit is an independent and objective review process that evaluates a company's internal control system, financial integrity, risk management protocols, and operational efficiency. It acts as a preventive tool to uncover potential weaknesses and ensure compliance with legal and organizational standards.",
+    "auditSubHeading4": "At AMY Bizz FZE, we perform thorough audits tailored to your industry, business model, and risk profile—ensuring that every aspect of your organization is reviewed with precision.",
+
+    "auditHeading3": "Our Internal Audit Process Covers:",
+    "auditPoint1": "Financial Audits",
+    "auditDesc1": "Examination of financial records, ledgers, and reports to ensure accuracy, completeness, and adherence to accounting standards.",
+    "auditPoint2": "Regulatory Compliance Reviews",
+    "auditDesc2": "Assessment of your adherence to UAE laws, FTA (Federal Tax Authority) guidelines, VAT regulations, and industry-specific compliance requirements.",
+    "auditPoint3": "Operational Efficiency Assessments",
+    "auditDesc3": "In-depth evaluation of business processes to identify bottlenecks, redundancies, and areas of inefficiency—followed by recommendations for improvement.",
+    "auditPoint4": "Risk Identification & Control Evaluation",
+    "auditDesc4": "Review of existing risk management practices and internal controls, along with identifying gaps and recommending mitigation strategies.",
+    "auditPoint5": "Corporate Governance & Ethics Reviews",
+    "auditDesc5": "Assessment of management practices, organizational structure, and ethical standards to ensure transparency, accountability, and sustainability.",
+    "auditPoint6": "Internal Control Systems Testing",
+    "auditDesc6": "Reviewing the effectiveness of your company's control mechanisms across departments to minimize fraud, errors, and operational risks.",
+    "auditPoint7": "IT & Systems Audit (on demand)",
+    "auditDesc7": "Evaluation of technology systems for data security, access control, and compliance with cyber governance standards."
+  },
+  "vatRegistration": {
+    "vatHeading1": "Simplify VAT Registration in Dubai with AMY Bizz FZE",
+    "vatSubHeading1": "Are you unsure how to handle VAT registration in Dubai or worried about missing important regulatory steps? VAT registration is a mandatory requirement for businesses operating in the UAE, as per the guidelines set by the Federal Tax Authority (FTA). While the FTA offers an online portal for VAT registration, navigating the legal and technical aspects can be overwhelming without expert guidance.",
+    "vatSubHeading2": "At AMY Bizz FZE, we offer end-to-end VAT registration services in the UAE, ensuring that your business remains compliant from day one. Our experienced tax professionals assist you at every stage—right from eligibility assessment and document preparation to timely application submission and obtaining your Tax Registration Number (TRN).",
+    "vatHeading2": "How to Register for VAT in UAE – Made Easy by AMY Bizz FZE",
+    "vatSubHeading3": "If you're planning to register for VAT in the UAE but don't know where to begin, let AMY Bizz FZE take the stress out of the process. As a reliable VAT consultancy in Dubai, we streamline the entire process and ensure that your business meets all FTA regulations and filing requirements.",
+    "vatSubHeading4": "We begin by understanding your business model and revenue structure to determine the right VAT registration category. Then, we help prepare and submit all required documents accurately and on time—ensuring no delays, no penalties, and full compliance.",
+    "vatHeading3": "Steps Involved in VAT Registration in UAE",
+    "vatSubHeading5": "Our VAT registration process includes the following steps:",
+    "vatPoint1": "FTA e-Portal Account Setup",
+    "vatDesc1": "We help you create a business account on the Federal Tax Authority's e-services platform.",
+    "vatPoint2": "Document Preparation",
+    "vatDesc2": "This includes trade license copies, passport and Emirates ID of owners, financial records, and projected turnover documents.",
+    "vatPoint3": "Application Submission",
+    "vatDesc3": "We accurately complete the VAT registration form, detailing your company's structure and activities.",
+    "vatPoint4": "TRN Issuance",
+    "vatDesc4": "Once approved, the FTA issues your Tax Registration Number, allowing your business to legally charge VAT and file returns.",
+    "vatHeading4": "Categories of VAT Registration in the UAE",
+    "vatSubHeading6": "Depending on your annual revenue, you may fall into one of the following VAT registration categories:",
+    "vatPoint5": "Mandatory VAT Registration",
+    "vatDesc5": "Applicable if your taxable turnover or imports exceed AED 375,000 annually. Businesses under this category are legally required to register and collect VAT.",
+    "vatPoint6": "Voluntary VAT Registration",
+    "vatDesc6": "Suitable for businesses with taxable turnover or imports above AED 187,500 but below AED 375,000. Voluntary registration helps SMEs gain credibility and recover input VAT, enhancing financial efficiency.",
+    "note1": "Before initiating VAT registration, AMY Bizz FZE helps you assess your eligibility and decide whether to register as a single entity or a tax group, based on your structure and goals.",
+    "vatHeading5": "VAT Registration for New Companies in the UAE",
+    "vatPoint7": "Mandatory threshold: AED 375,000",
+    "vatDesc7": "",
+    "vatPoint8": "Voluntary threshold: AED 187,500",
+    "vatDesc8": "",
+    "note2": "If your projections are below these thresholds, the FTA may reject your application and no TRN will be issued. However, if your business expects rapid growth or deals with VAT-registered suppliers and clients, we recommend planning ahead and consulting with our tax experts to prepare for early registration when eligible."
+  },
+  "vatReporting": {
+    "vatFilingHeading1": "Timely & Compliant VAT Return Filing Services in UAE – Powered by AMY Bizz FZE",
+    "vatFilingSubHeading1": "Under UAE VAT law, all registered businesses are required to submit their VAT returns in a timely manner by filing a VAT return form as prescribed by the Federal Tax Authority (FTA). This filing must be completed within 28 days from the end of each tax period, and it is to be done exclusively through the FTA's online portal.",
+    "vatFilingSubHeading2": "Failure to submit VAT returns on time or any incorrect filing can lead to significant penalties and compliance issues. Therefore, businesses must ensure accuracy and punctuality in every VAT submission. At AMY Bizz FZE, we specialize in offering end-to-end VAT return filing services in the UAE, helping businesses stay fully compliant while reducing the risk of fines or errors.",
+
+    "vatFilingHeading2": "What Is VAT Return Filing and Why Is It Important?",
+
+    "vatFilingSubHeading3": "VAT return filing involves reporting the taxable supplies, input tax recoverable, and overall VAT liability to the FTA for a specific tax period. This is a legal obligation for any VAT-registered business operating in the UAE. The FTA activates VAT return access only after successful VAT registration and TRN issuance.",
+    "vatFilingSubHeading4": "While businesses may choose to file returns themselves, working with a registered and experienced VAT consultant like AMY Bizz FZE ensures that the process is handled accurately and efficiently, with no room for oversight or delay.",
+    "vatFilingHeading3": "Our VAT Return Filing Services Include:",
+    "vatFilingSubHeading5": "What Is VAT Return Filing and Why Is It Important? VAT return filing involves reporting the taxable supplies, input tax recoverable, and overall VAT liability to the FTA for a specific tax period. This is a legal obligation for any VAT-registered business operating in the UAE. The FTA activates VAT return access only after successful VAT registration and TRN issuance.",
+    "vatFilingPoint1": "Reviewing your tax period and VAT obligations",
+    "vatFilingDesc1": "",
+    "vatFilingPoint2": "Verifying and reconciling sales, purchases, and expense records",
+    "vatFilingDesc2": "",
+    "vatFilingPoint3": "Preparing VAT return reports aligned with FTA standards",
+    "vatFilingDesc3": "",
+    "vatFilingPoint4": "Filing returns directly through the FTA portal on your behalf",
+    "vatFilingDesc4": "",
+    "vatFilingPoint5": "Handling communication and clarifications with the FTA, if needed",
+    "vatFilingDesc5": "",
+    "vatFilingPoint6": "Providing guidance on VAT payable or refund status",
+    "vatFilingDesc6": "",
+    "vatFilingPoint7": "Regular reminders to help avoid late submissions and fines",
+    "vatFilingDesc7": ""
+  },
+  "corporateTaxRegistration": {
+    "corporateTaxHeading1": "Corporate Tax Registration Services in the UAE – AMY Bizz FZE",
+    "corporateTaxSubHeading1": "With the UAE introducing Corporate Tax effective from June 1, 2023, businesses across the Emirates are required to adapt to a new regulatory landscape. As per the Federal Decree-Law No. 47 of 2022, a 9% corporate tax is now applicable on taxable income exceeding AED 375,000, while income below this threshold remains exempt at 0%. This reform places the UAE among other GCC countries aligning with international tax practices and transparency standards.",
+    "corporateTaxSubHeading2": "To comply with the law, all taxable entities—including mainland businesses, Free Zone entities, and even exempt persons—must register with the Federal Tax Authority (FTA) and obtain a Corporate Tax Registration Number. At AMY Bizz FZE, we support businesses of all sizes in navigating the registration process, ensuring timely compliance and error-free filing.",
+    "corporateTaxHeading2": "Why the UAE Introduced Corporate Tax",
+    "corporateTaxPoint1": "This move reflects the UAE's ongoing efforts to strengthen its position as a globally competitive business hub while ensuring alignment with OECD tax frameworks and international transparency requirements. It aims to curb harmful tax practices and promote responsible tax behavior across corporate sectors, contributing to long-term economic stability.",
+    "corporateTaxDesc1": "",
+    "corporateTaxHeading3": "Corporate Tax Registration in UAE – Who Must Register?",
+    "corporateTaxPoint2": "All taxable persons, including Free Zone Persons and natural persons engaged in business activities, must register for Corporate Tax.",
+    "corporateTaxDesc2": "",
+    "corporateTaxPoint3": "Exempt persons (such as qualifying government entities or pension funds) are still required to complete registration, even if no tax is due.",
+    "corporateTaxDesc3": "",
+    "corporateTaxPoint4": "Businesses must file their Corporate Tax Return within nine months after the end of their respective financial year and settle any tax liability due.",
+    "corporateTaxDesc4": "",
+    "corporateTaxHeading4": "How to Register for Corporate Tax in the UAE",
+    "corporateTaxSubHeading3": "The FTA has introduced a dedicated pre-registration system via the EmaraTax platform, which is used for all federal tax activities including:",
+    "corporateTaxPoint5": "Corporate Tax & VAT registration",
+    "corporateTaxDesc5": "",
+    "corporateTaxPoint6": "Filing and submitting returns",
+    "corporateTaxDesc6": "",
+    "corporateTaxPoint7": "Requesting refunds or amendments",
+    "corporateTaxDesc7": "",
+    "corporateTaxPoint8": "Making payments or deregistration",
+    "corporateTaxDesc8": "",
+    "corporateTaxPoint9": "Creating or updating your FTA account on EmaraTax",
+    "corporateTaxDesc9": "",
+    "corporateTaxPoint10": "Preparing and uploading the necessary documents",
+    "corporateTaxDesc10": "",
+    "corporateTaxHeading5": "Corporate Tax Rates in the UAE",
+    "corporateTaxPoint11": "0% Corporate Tax on taxable income up to AED 375,000 (for all businesses, including Free Zone Qualifying Income).",
+    "corporateTaxDesc11": "",
+    "corporateTaxPoint12": "9% Corporate Tax on taxable income exceeding AED 375,000, including non-qualifying Free Zone income and mainland business profits.",
+    "corporateTaxDesc12": "",
+    "corporateTaxPoint13": "Large multinational enterprises falling under the OECD BEPS Pillar 2 framework (with consolidated global revenues exceeding AED 3.15 billion) will be subject to additional regulations, although the UAE has deferred this until at least 2025.",
+    "corporateTaxDesc13": ""
+  },
+  "corporateTaxFiling": {
+    "corporateTaxFilingHeading1": "Understanding Corporate Tax in the UAE – A Guide by AMY Bizz FZE",
+    "corporateTaxFilingSubHeading1": "For years, the United Arab Emirates has remained a leading destination for entrepreneurs and investors, thanks to its low-tax framework and pro-business policies. However, starting June 1, 2023, the landscape evolved with the introduction of Corporate Tax (CT) — a federal initiative aimed at aligning the UAE with global tax standards while ensuring long-term economic sustainability.",
+    "corporateTaxFilingSubHeading2": "At AMY Bizz FZE, we believe businesses must stay ahead of regulatory changes, and our goal is to simplify your Corporate Tax compliance journey by helping you understand its fundamentals, obligations, and opportunities.",
+    "corporateTaxFilingHeading2": "What Is Corporate Tax in the UAE?",
+    "corporateTaxFilingPoint1": "Corporate Tax is a direct tax imposed on the net profits of legal entities and businesses operating in the UAE. It is now a mandatory compliance requirement for most companies and is governed under Federal Decree-Law No. 47 of 2022. Whether you operate as a Free Zone entity, mainland company, or foreign branch, understanding how Corporate Tax impacts your business is essential.",
+    "corporateTaxFilingDesc1": "",
+    "corporateTaxFilingHeading3": "Corporate Tax Rates in the UAE",
+    "corporateTaxFilingPoint2": "0% Rate – For taxable income up to AED 375,000, supporting small and micro businesses.",
+    "corporateTaxFilingDesc2": "",
+    "corporateTaxFilingPoint3": "9% Rate – Applies to taxable profits exceeding AED 375,000 across all sectors, unless exceptions apply.",
+    "corporateTaxFilingDesc3": "",
+    "corporateTaxFilingPoint4": "Foreign Banks – May still be taxed under individual emirate laws, often at 20%.",
+    "corporateTaxFilingDesc4": "",
+    "corporateTaxFilingHeading4": "Exceptions Include:",
+    "corporateTaxFilingPoint5": "Oil & Gas Companies – Continue under separate tax agreements.",
+    "corporateTaxFilingDesc5": "",
+    "corporateTaxFilingPoint6": "Multinational Groups (MNEs) – Entities exceeding AED 3.15 billion in global revenue may face different tax implications under OECD BEPS Pillar 2, with implementation expected no earlier than 2025.",
+    "corporateTaxFilingDesc6": "",
+    "corporateTaxFilingPoint7": "",
+    "corporateTaxFilingDesc7": "",
+    "corporateTaxFilingHeading5": "Who Needs to Register for Corporate Tax?",
+    "corporateTaxFilingPoint8": "UAE Resident Companies – Registered entities incorporated or effectively managed within the UAE.",
+    "corporateTaxFilingDesc8": "",
+    "corporateTaxFilingPoint9": "Natural Persons (Sole Proprietors/Entrepreneurs) – If annual UAE turnover exceeds AED 1 million.",
+    "corporateTaxFilingDesc9": "",
+    "corporateTaxFilingPoint10": "Non-Resident Companies – With a permanent establishment (PE) or UAE-sourced income.",
+    "corporateTaxFilingDesc10": "",
+    "corporateTaxFilingPoint11": "Even exempt entities (such as government bodies, qualifying pension funds, or certain Free Zone businesses) must complete corporate tax registration with the Federal Tax Authority (FTA) to validate their exemption status.",
+    "corporateTaxFilingDesc11": "",
+    "corporateTaxFilingPoint12": "",
+    "corporateTaxFilingDesc12": "",
+    "corporateTaxFilingHeading6": "How Does Corporate Tax Work in Practice?",
+    "corporateTaxFilingPoint13": "Register for Corporate Tax with the FTA and obtain a Corporate Tax Registration Number.",
+    "corporateTaxFilingDesc13": "",
+    "corporateTaxFilingPoint14": "Maintain proper books of accounts, separating business and non-business income clearly.",
+    "corporateTaxFilingDesc14": "",
+    "corporateTaxFilingPoint15": "Calculate taxable income: Start with gross income, then deduct allowable expenses and eligible exemptions.",
+    "corporateTaxFilingDesc15": "",
+    "corporateTaxFilingHeading7": "What Is Considered Taxable Income?",
+    "corporateTaxFilingPoint16": "Operating Profits – From sales, services, commissions, and other business activities.",
+    "corporateTaxFilingDesc16": "",
+    "corporateTaxFilingPoint17": "Capital Gains – Earnings from asset sales or investments, unless exempt.",
+    "corporateTaxFilingDesc17": "",
+    "corporateTaxFilingPoint18": "Other Income – Such as rental income, royalties, or UAE-sourced income for non-residents.",
+    "corporateTaxFilingDesc18": "",
+    "corporateTaxFilingPoint19": "Businesses can deduct legitimate operational expenses such as rent, salaries, marketing, depreciation, and administrative costs — as long as they're necessary for generating revenue.",
+    "corporateTaxFilingDesc19": "",
+    "corporateTaxFilingPoint20": "File an annual Corporate Tax Return within nine months after the end of the financial year.",
+    "corporateTaxFilingDesc20": "",
+    "corporateTaxFilingPoint21": "Pay any outstanding Corporate Tax due within the same timeline to avoid penalties.",
+    "corporateTaxFilingDesc21": ""
+  },
+  "payrollServices": {
+    "heading1": "Payroll Outsourcing Services in Dubai – Powered by AMY Bizz FZE",
+    "subHeading1": "Employees are the heartbeat of any business—and ensuring their compensation is managed accurately and on time is a critical function. However, payroll processing in the UAE can be complex, requiring strict compliance with local labor laws, tax regulations, and evolving administrative requirements. At AMY Bizz FZE, we offer reliable and secure payroll outsourcing services designed to streamline this essential function so you can focus on growing your business.",
+    "subHeading2": "Whether you're a startup or an established enterprise, our custom payroll solutions ensure efficiency, accuracy, and compliance—all while maintaining complete confidentiality.",
+    "heading2": "Why Outsource Payroll in Dubai?",
+    "subheading4": "Managing payroll in-house can be time-consuming, costly, and prone to human error. By outsourcing your payroll function to AMY Bizz FZE, you gain access to seasoned professionals who stay updated with UAE labour laws, tax changes, and WPS requirements—ensuring your payroll remains error-free and compliant.",
+    "heading3": "Key Benefits of Our Payroll Services:",
+    "pointsTitle1": "Reduced operational costs",
+    "pointsDescription1": "no need to maintain dedicated payroll software or staff.",
+    "pointsTitle2": "Full compliance",
+    "pointsDescription2": "with UAE labour law, WPS, gratuity, and tax obligations.",
+    "pointsTitle3": "Enhanced accuracy",
+    "pointsDescription3": "timely and error-free calculations.",
+    "pointsTitle4": "Data confidentiality",
+    "pointsDescription4": "payroll records are securely processed and maintained.",
+    "pointsTitle5": "Time efficiency",
+    "pointsDescription5": "let your HR team focus on strategic initiatives, not admin tasks.",
+    "pointsTitle6": "Expert support",
+    "pointsDescription6": "immediate assistance for complex payroll queries or legal changes.",
+    "heading4": "What's Included in Our Payroll Management Services?",
+    "subHeading5": "Our end-to-end payroll solutions in the UAE are tailored for flexibility and scalability:",
+    "pointsTitle7": "Preparation of monthly payroll and salary slips",
+    "pointsDescription7": "",
+    "pointsTitle8": "Bank transfer letters for salary disbursements",
+    "pointsDescription8": "",
+    "pointsTitle9": "WPS file generation as per UAE Ministry of Labour requirements",
+    "pointsDescription9": "",
+    "pointsTitle10": "Gratuity & end-of-service benefit calculations",
+    "pointsDescription10": "",
+    "pointsTitle11": "Leave management including annual leave, sick leave, and paid time off",
+    "pointsDescription11": "",
+    "pointsTitle12": "Assistance with medical insurance selection",
+    "pointsDescription12": "",
+    "pointsTitle13": "Issuance of salary certificates, offer letters, and experience letters",
+    "pointsDescription13": "",
+    "pointsTitle14": "Final settlement for resignations and terminations, including during probation",
+    "pointsDescription14": "",
+    "pointsTitle15": "Regular updates on legal and regulatory changes affecting payroll in UAE",
+    "pointsDescription15": "",
+    "note1": "Whether you have five employees or five hundred, our approach is personalized, scalable, and secure.",
+    "heading5": "How Does Payroll Outsourcing Work with AMY Bizz FZE?",
+    "subHeading6": "When you outsource your payroll to AMY Bizz FZE, we take full ownership of:",
+    "pointsTitle16": "Data Collection",
+    "pointsDescription16": "Gathering employee details, salary components, and contractual terms.",
+    "pointsTitle17": "Salary Calculations",
+    "pointsDescription17": "Based on base pay, overtime, deductions, and bonuses.",
+    "pointsTitle18": "WPS Processing",
+    "pointsDescription18": "Generating approved salary files for seamless WPS transfers.",
+    "pointsTitle19": "Payslip Issuance",
+    "pointsDescription19": "Secure delivery of individual payslips each pay cycle.",
+    "pointsTitle20": "Gratuity & Settlements",
+    "pointsDescription20": "Calculating and documenting end-of-service benefits in line with UAE law.",
+    "pointsTitle21": "HR Compliance",
+    "pointsDescription21": "Aligning with labour ministry requirements and payroll audits.",
+    "note2": "We operate with complete transparency and accuracy, offering both monthly and annual payroll service packages to meet your business needs.",
+    "heading6": "Understanding the Payroll Process – Step-by-Step",
+    "subHeading7": "If you're managing payroll internally or simply want to understand how it works, here's a simplified overview:",
+    "pointsTitle22": "Collect employee data",
+    "pointsDescription22": "Basic salary, allowances, leaves, and deductions.",
+    "pointsTitle23": "Calculate gross salary",
+    "pointsDescription23": "Combine fixed and variable components.",
+    "pointsTitle24": "Add overtime or bonuses",
+    "pointsDescription24": "As per labour law or internal policy.",
+    "pointsTitle25": "Apply deductions",
+    "pointsDescription25": "For absences, penalties, or unpaid leave.",
+    "pointsTitle26": "Generate WPS files",
+    "pointsDescription26": "Upload to the Ministry of Labour's system for disbursal.",
+    "pointsTitle27": "Issue payslips and reports",
+    "pointsDescription27": "Provide employees with breakdowns and summaries.",
+    "note3": "AMY Bizz FZE takes care of each step on your behalf—ensuring you’re always one step ahead of payroll compliance."
+  },
+  "misReportingAndComplianceReview": {
+    "misHeading1": "MIS Reporting & Compliance Services in Dubai, UAE – AMY Bizz FZE",
+    "misSubHeading1": "In today's fast-paced business world, decision-making is no longer driven by instincts alone—it requires data, insights, and clarity. As your company scales and operations become more complex, the need for accurate, timely, and organized information becomes vital. At AMY Bizz FZE, we offer Management Information System (MIS) Reporting Services in Dubai to help you make smarter, faster, and more informed business decisions.",
+    "misSubHeading2": "Our MIS reporting solutions are tailored to meet the unique needs of startups, SMEs, and growing enterprises across the UAE. From sales and expenses to employee productivity and inventory performance—we translate raw data into actionable insights.",
+    "misHeading2": "What is MIS Reporting?",
+    "misPoint1": "MIS (Management Information System) Reporting is the process of collecting, organizing, and presenting financial, operational, and business data in a clear and structured format. The goal is to support strategic planning, improve performance monitoring, and ensure operational control.",
+    "misDesc1": "",
+    "misHeading3": "Benefits of MIS Reporting for Your Business",
+    "misPoint2": "Informed Decision-Making",
+    "misDesc2": "Gain detailed insights to support your planning, budgeting, and performance evaluations.",
+    "misPoint3": "Error Reduction",
+    "misDesc3": "Reduce the likelihood of mistakes with automated and system-driven reporting.",
+    "misPoint4": "Time-Saving",
+    "misDesc4": "Save hours of manual tracking and reconciliation.",
+    "misPoint5": "Improved Efficiency",
+    "misDesc5": "Monitor employee output, machine usage, inventory levels, and sales metrics all in one place.",
+    "misPoint6": "Regulatory Compliance",
+    "misDesc6": "Stay compliant with UAE tax, accounting, and corporate regulations.",
+    "misPoint7": "Data Confidentiality",
+    "misDesc7": "All reports are prepared under strict confidentiality and data protection standards.",
+    "misHeading4": "Types of MIS Reports We Provide",
+    "misPoint8": "Accounting MIS Reports",
+    "misDesc8": "",
+    "misPoint9": "Profit & Loss Statements",
+    "misDesc9": "",
+    "misPoint10": "Cash Flow Reports",
+    "misDesc10": "",
+    "misPoint11": "Expense Analysis",
+    "misDesc11": "",
+    "misPoint12": "Budget vs Actual Reports",
+    "misDesc12": "",
+    "misHeading5": "Finance MIS Reports",
+    "misPoint13": "Fund Utilization Reports",
+    "misDesc13": "",
+    "misPoint14": "Financial Ratio Analysis",
+    "misDesc14": "",
+    "misPoint15": "Investment Monitoring",
+    "misDesc15": "",
+    "misPoint16": "Forecasting & Variance Reports",
+    "misDesc16": "",
+    "misHeading6": "Inventory MIS Reports",
+    "misPoint17": "Stock Valuation Reports",
+    "misDesc17": "",
+    "misPoint18": "Reorder Level Analysis",
+    "misDesc18": "",
+    "misPoint19": "Obsolete Stock Reports",
+    "misDesc19": "",
+    "misPoint20": "Inventory Movement Tracking",
+    "misDesc20": "",
+    "misHeading7": "Sales & Operations Reports",
+    "misPoint21": "Sales Performance Dashboards",
+    "misDesc21": "",
+    "misPoint22": "Region/Branch-wise Sales Analytics",
+    "misDesc22": "",
+    "misPoint23": "Productivity Reports",
+    "misDesc23": "",
+    "misPoint24": "Revenue Forecasting",
+    "misDesc24": "",
+    "misHeading8": "Management Control Reports",
+    "misPoint25": "KPI Monitoring Reports",
+    "misDesc25": "",
+    "misPoint26": "Costing and Budgeting Reports",
+    "misDesc26": "",
+    "misPoint27": "Departmental Performance Summaries",
+    "misDesc27": "",
+    "misPoint28": "Management Dashboards",
+    "misDesc28": "",
+    "misHeading9": "Why Outsource MIS Reporting to AMY Bizz FZE?",
+    "misPoint29": "Access to Professional Expertise",
+    "misDesc29": "",
+    "misPoint30": "Use of the Latest Technology and Tools",
+    "misDesc30": "",
+    "misPoint31": "Cost-Efficient Compared to Hiring In-House Teams",
+    "misDesc31": "",
+    "misPoint32": "Faster Turnaround Time with Real-Time Reporting",
+    "misDesc32": ""
+  },
+  "ABOUT_US": {
+    "META_DATA": {
+      "URL": "https://amybizz.com/en/about-us",
+      "TITLE": "About Amybizz - Your Trusted Financial Partner in Dubai, UAE",
+      "DESCRIPTION": "Learn about Amybizz FZE, a leading accounting and financial services provider in Dubai. Discover our team, values, and commitment to helping businesses achieve financial compliance and growth.",
+      "KEY_WORDS": "about amybizz, accounting services dubai, financial services uae, vat registration, corporate tax, bookkeeping dubai, audit services, payroll services uae"
+    }
+  },
+  "CONTACT_US": {
+    "META_DATA": {
+      "URL": "https://amybizz.com/en/contact-us",
+      "TITLE": "Contact Amybizz - Accounting & Financial Services in Dubai",
+      "DESCRIPTION": "Get in touch with Amybizz FZE for professional accounting, VAT, corporate tax, and financial consulting services in Dubai, UAE. Schedule a consultation today.",
+      "KEY_WORDS": "contact amybizz, accounting services dubai, financial consulting uae, vat experts, corporate tax advisors, bookkeeping services, audit firms dubai"
+    }
+  },
+  "SERVICES": {
+    "META_DATA": {
+      "URL": "https://amybizz.com/en/services",
+      "TITLE": "Accounting & Financial Services - Amybizz FZE Dubai",
+      "DESCRIPTION": "Comprehensive accounting and financial services in Dubai including VAT registration, corporate tax filing, bookkeeping, payroll services, audit, and MIS reporting.",
+      "KEY_WORDS": "accounting services dubai, vat registration uae, corporate tax filing, bookkeeping services, payroll processing, audit assurance, mis reporting, financial services dubai"
+    }
+  },
+  "privacyPolicy": {
+    "heading": "Privacy Policy",
+    "lastUpdated": "Last Updated:",
+
+    "whoWeAreTitle": "Who We Are",
+    "whoWeAreDescription": "At AMYBizz, we are committed to protecting your privacy and ensuring that your personal and financial data is handled securely. This Privacy Policy explains what data we collect, why we collect it, and how it is used.",
+
+    "personalDataTitle": "What Personal Data We Collect and Why",
+
+    "commentsTitle": "Comments",
+    "commentsDescription": "When visitors leave comments on our site, we collect the data shown in the comment form, along with the visitor's IP address and browser user agent string for spam detection. An anonymized string created from your email address (a hash) may be used by the Gravatar service to check if you are using it. The Gravatar privacy policy is available here: https://automattic.com/privacy/. After your comment is approved, your profile picture may be visible publicly in the context of your comment.",
+
+    "mediaTitle": "Media",
+    "mediaDescription": "If you upload images to the website, please avoid uploading images with embedded location data (EXIF GPS). Visitors can download and extract any location data from images uploaded on the site.",
+
+    "contactFormsTitle": "Contact Forms",
+    "contactFormsDescription": "Information submitted via contact forms is collected to respond to your inquiries and provide the requested services, including accounting, bookkeeping, auditing, and financial consulting.",
+
+    "financialDocsTitle": "Financial Documents & Data",
+    "financialDocsDescription": "Any financial documents or sensitive data submitted by clients (e.g., invoices, statements, audit documents) are collected solely to provide professional services. We ensure that all such data is stored securely and handled confidentially.",
+
+    "cookiesTitle": "Cookies",
+    "cookiesItem1": "If you leave a comment, you may opt-in to save your name, email, and website in cookies for convenience. These cookies last one year.",
+    "cookiesItem2": "When visiting the login page, temporary cookies check whether your browser accepts cookies; they are discarded when you close the browser.",
+    "cookiesItem3": "Login-related cookies may be set to save login info and screen preferences. These cookies vary in duration from 2 days to 1 year depending on the type.",
+
+    "embeddedTitle": "Embedded Content from Other Websites",
+    "embeddedDescription": "Content embedded from other websites (videos, images, articles) behaves as if you visited those websites directly. These third-party websites may collect data, use cookies, and track your interactions.",
+
+    "analyticsTitle": "Analytics",
+    "analyticsDescription": "We may use analytics tools to monitor site usage and improve user experience.",
+
+    "sharingDataTitle": "Who We Share Your Data With",
+    "sharingDataDescription": "We do not sell your personal or financial information. Your data may be shared with trusted service providers only to enable functionality, improve services, or comply with legal requirements.",
+
+    "dataRetentionTitle": "How Long We Retain Your Data",
+    "dataRetentionItem1": "Comments and their metadata are retained indefinitely to allow automatic recognition and approval of follow-up comments.",
+    "dataRetentionItem2": "Registered user's personal information is stored in their profile and can be edited or deleted at any time, except for the username.",
+    "dataRetentionItem3": "Client financial data is retained only as long as necessary to provide services and comply with UAE financial regulations.",
+
+    "userRightsTitle": "Your Rights Over Your Data",
+    "userRightsDescription": "You can request an exported file of the personal and financial data we hold about you or request that we erase your personal data. This excludes any information we must retain for legal, administrative, or security purposes.",
+
+    "confidentialityTitle": "Confidentiality & Security",
+    "confidentialityDescription": "We maintain strict confidentiality for all client financial information. All personal and financial data is protected using appropriate technical and organizational measures to prevent unauthorized access, alteration, or disclosure.",
+
+    "complianceTitle": "Regulatory Compliance",
+    "complianceDescription": "We comply with UAE financial and data protection regulations to ensure that your information is handled lawfully and securely.",
+
+    "dataTransferTitle": "Where We Send Your Data",
+    "dataTransferDescription": "Visitor comments may be checked using automated spam detection services. Financial data may be processed using secure, compliant third-party software providers.",
+
+    "breachTitle": "Data Breach Procedures",
+    "breachDescription": "In the event of a data breach, we will notify affected users and regulatory authorities as required by applicable law.",
+
+    "thirdPartyTitle": "Third-Party Data",
+    "thirdPartyDescription": "We may receive data from trusted third-party sources only to improve the services we provide.",
+
+    "automationTitle": "Automated Decision Making",
+    "automationDescription": "We do not use automated decision-making or profiling that significantly affects users."
+  }
+}

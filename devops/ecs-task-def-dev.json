@@ -1,0 +1,98 @@
+{
+  "containerDefinitions": [
+    {
+      "name": "portfolio-website",
+      "image": "118950180585.dkr.ecr.ap-south-1.amazonaws.com/portfolio-website:1",
+      "cpu": 256,
+      "memory": 512,
+      "portMappings": [],
+      "essential": true,
+      "environment": [
+        {
+          "name": "ENV_CHECK",
+          "value": "true"
+        },
+        {
+          "name": "TARGET_ENV",
+          "value": "dev"
+        }
+      ],
+      "mountPoints": [
+        {
+          "sourceVolume": "websites",
+          "containerPath": "/efs/html",
+          "readOnly": false
+        }
+      ],
+      "volumesFrom": [],
+      "user": "1001:1001",
+      "systemControls": []
+    }
+  ],
+  "family": "portfolio-website",
+  "taskRoleArn": "arn:aws:iam::118950180585:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::118950180585:role/ecsTaskExecutionRole",
+
+  "volumes": [
+    {
+      "name": "websites",
+      "efsVolumeConfiguration": {
+        "fileSystemId": "fs-0187c36b701145af6",
+        "rootDirectory": "/",
+        "transitEncryption": "ENABLED",
+        "authorizationConfig": {
+          "accessPointId": "fsap-05650c4ed11714418",
+          "iam": "ENABLED"
+        }
+      }
+    }
+  ],
+  "networkMode": "bridge",
+  "status": "ACTIVE",
+  "requiresAttributes": [
+    {
+      "name": "ecs.capability.efsAuth"
+    },
+    {
+      "name": "com.amazonaws.ecs.capability.ecr-auth"
+    },
+    {
+      "name": "ecs.capability.efs"
+    },
+    {
+      "name": "com.amazonaws.ecs.capability.docker-remote-api.1.17"
+    },
+    {
+      "name": "com.amazonaws.ecs.capability.task-iam-role"
+    },
+    {
+      "name": "com.amazonaws.ecs.capability.docker-remote-api.1.25"
+    },
+    {
+      "name": "ecs.capability.execution-role-ecr-pull"
+    },
+    {
+      "name": "com.amazonaws.ecs.capability.docker-remote-api.1.18"
+    },
+    {
+      "name": "ecs.capability.task-eni"
+    }
+  ],
+  "placementConstraints": [],
+  "compatibilities": ["EC2", "FARGATE"],
+  "requiresCompatibilities": ["EC2"],
+  "cpu": "256",
+  "memory": "512",
+  "runtimePlatform": {
+    "cpuArchitecture": "ARM64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "registeredAt": "2025-04-29T19:21:19.679Z",
+  "registeredBy": "arn:aws:iam::118950180585:root",
+  "tags": [
+    {
+      "key": "org",
+      "value": "enablero"
+    }
+  ]
+}

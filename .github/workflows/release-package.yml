@@ -1,0 +1,149 @@
+name: Build and Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      image_tag: ${{ env.IMAGE_TAG }}
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.ACTION_TOKEN }}
+
+      - name: Get repository name
+        run: |
+          echo "REPO_NAME=$(basename ${{ github.repository }})" >> $GITHUB_ENV
+
+      - name: Build the project
+        run: npm run build
+
+      - name: Set Image Tag
+        id: imageTag
+        run: |
+          echo "IMAGE_TAG=$(date +"%Y%m%d%H%M%S")" >> $GITHUB_ENV
+
+      - name: Set Git Tag
+        id: gitTag
+        run: echo "GIT_TAG=dev-${{env.IMAGE_TAG}}" >> $GITHUB_ENV
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ap-south-1
+
+      - name: Set Repo Uri
+        id: repoUri
+        run: echo "REPO_URI=${{vars.DOCKER_REPO_URI}}/${{ env.REPO_NAME }}" >> $GITHUB_ENV
+
+      - name: Log in to Amazon ECR
+        uses: aws-actions/amazon-ecr-login@v1
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+        with:
+          buildkitd-flags: --debug
+
+      - name: Build and Push Docker Image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          platforms: linux/arm64,linux/amd64
+          push: true
+          tags: ${{ env.REPO_URI }}:${{ env.IMAGE_TAG }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+          build-args: |
+            NODE_ENV=production
+
+      - name: Create Git Tag
+        run: |
+          git config --global user.name 'github-actions'
+          git config --global user.email 'github-actions@github.com'
+          echo "Creating tag ${{env.GIT_TAG}}"
+          git tag ${{env.GIT_TAG}}
+          git push origin ${{env.GIT_TAG}} --no-verify
+
+  deploy:
+    needs: [build]
+    runs-on: ubuntu-latest
+    env:
+      IMAGE_TAG: ${{ needs.build.outputs.image_tag }}
+    steps:
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v2
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ap-south-1
+      - name: Get repository name
+        run: |
+          echo "REPO_NAME=$(basename ${{ github.repository }})" >> $GITHUB_ENV 
+          echo "${{ env.IMAGE_TAG }}"
+
+      - name: Set Repo Uri
+        id: repoUri
+        run: echo "REPO_URI=${{vars.DOCKER_REPO_URI}}/${{ env.REPO_NAME }}" >> $GITHUB_ENV
+
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Render ECS Task Definition
+        uses: aws-actions/amazon-ecs-render-task-definition@v1
+        with:
+          task-definition: devops/ecs-task-def-dev.json
+          container-name: ${{ env.REPO_NAME }}
+          image: ${{ env.REPO_URI }}:${{ env.IMAGE_TAG }}
+        id: rendered-task-def
+
+      - name: Register Task Definition
+        run: |
+          # Remove tags field from task definition if it exists
+          TASK_DEF=$(cat ${{ steps.rendered-task-def.outputs.task-definition }} | jq 'del(.tags)')
+          echo "$TASK_DEF" > task-def-no-tags.json
+
+          aws ecs register-task-definition \
+            --cli-input-json file://task-def-no-tags.json
+
+      - name: Run ECS Task
+        run: |
+          # Get first subnet from the default VPC
+          SUBNET_ID=$(aws ec2 describe-subnets --filters "Name=default-for-az,Values=true" --query 'Subnets[0].SubnetId' --output text)
+
+          # Get security group from the default VPC
+          SECURITY_GROUP_ID=$(aws ec2 describe-security-groups --filters "Name=group-name,Values=default" --query 'SecurityGroups[0].GroupId' --output text)
+
+          # Get the latest task definition ARN
+          TASK_FAMILY="${{ env.REPO_NAME }}"
+          TASK_DEF_ARN=$(aws ecs describe-task-definition \
+            --task-definition $TASK_FAMILY \
+            --query 'taskDefinition.taskDefinitionArn' \
+            --output text)
+
+          echo "Using Subnet: $SUBNET_ID"
+          echo "Using Security Group: $SECURITY_GROUP_ID"
+          echo "Using Task Definition: $TASK_DEF_ARN"
+
+          aws ecs run-task \
+            --cluster enablero-cluster \
+            --task-definition $TASK_DEF_ARN \
+            --launch-type EC2
